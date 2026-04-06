@@ -15,7 +15,7 @@ Participating in the Avito internship program as a QA-engineer.
 ```bash
 # Клонировать репозиторий
 git clone <your-repo-url>
-cd Avito_Tasks
+cd Avito_Tasks(Перейдите в папку проекта, если переход не произошел автоматически)
 
 # Установить зависимости
 npm install
